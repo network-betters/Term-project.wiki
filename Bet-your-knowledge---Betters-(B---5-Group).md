@@ -28,3 +28,5 @@
 * Kang hyung dong - Make the presentation and provide information, Proposal presentation
 * Kim You Min - Management GitHub and Wiki page
 * Lee Won Sang - Final presentation, Implementing and management database
+
+## _Time Line_
