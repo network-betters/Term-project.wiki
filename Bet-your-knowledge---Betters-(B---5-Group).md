@@ -25,8 +25,8 @@
 * Multithread system for each topic
 
 ## _Role of each Member_
-* Kang hyung dong - Make the presentation and provide information, Proposal presentation
-* Kim You Min - Management GitHub and Wiki page
+* Kang hyung dong - Proposal presentation, implementing Java socket.
+* Kim You Min - Management of GitHub and Wiki page, implementing Java thread
 * Lee Won Sang - Final presentation, Implementing and management database
 
 ## _Time Line_
