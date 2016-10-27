@@ -27,8 +27,8 @@
 
 ## _Role of each Member_
 * Kang hyung dong - Proposal presentation, implementing Java socket.
-* Kim You Min - Management of GitHub and Wiki page, implementing Java thread
-* Lee Won Sang - Final presentation, Implementing and management database
+* Kim You Min - Management of GitHub and Wiki page, implementing Java thread.
+* Lee Won Sang - Final presentation, Implementing and management database.
 
 ## _Time Line_
 ![](https://cloud.githubusercontent.com/assets/23094883/19766651/ff69ac40-9c89-11e6-8c94-ecc989cd5c9c.png)
