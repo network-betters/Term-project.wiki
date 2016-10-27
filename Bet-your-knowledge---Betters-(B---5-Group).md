@@ -1,4 +1,4 @@
-#**Betters management page**
+#**"Betters" management page**
 
 ## _Member List_
 * Kang Hyeong Dong (fire7009@naver.com)
@@ -11,12 +11,13 @@
 
 ## _Key Feature_
 * User can bet points on quiz game, like a gamble.
+* We make our own rules of betting system.
 
 ## _Contents_
 * Our application uses database for storing information about quiz and answer.
 * When user connect with server, user will take point. When user leaves the server, that point will be lost.
 * Betting and Point system
-* Rank System - development potential
+* Ranking System - development potential
 
 ## _Required Technology_
 * Database system
