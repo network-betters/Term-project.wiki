@@ -11,12 +11,14 @@
 
 ## _Key Feature_
 * User can bet points on quiz game, like a gamble.
-* We make our own rules of betting system.
+* User can choice various quiz type, such as speed quiz, flash quiz, basic quiz etc.
+* Betting system provides communication between server and client more dynamically.
 
 ## _Contents_
 * Our application uses database for storing information about quiz and answer.
 * When user connect with server, user will take point. When user leaves the server, that point will be lost.
 * Betting and Point system
+* Minimum raise point will be set by quiz type.
 * Ranking System - development potential
 
 ## _Required Technology_
@@ -26,9 +28,9 @@
 * Multithread system for each topic
 
 ## _Role of each Member_
-* Kang hyung dong - Proposal presentation, implementing Java socket.
-* Kim You Min - Management of GitHub and Wiki page, implementing Java thread.
-* Lee Won Sang - Final presentation, Implementing and management database.
+* Kang hyung dong - Proposal presentation, implementing server side.
+* Kim You Min - Management of GitHub and Wiki page, implementing client side and swing GUI.
+* Lee Won Sang - Final presentation, Implementing database with spring framework and server side.
 
 ## _Time Line_
 ![](https://cloud.githubusercontent.com/assets/23094883/19766651/ff69ac40-9c89-11e6-8c94-ecc989cd5c9c.png)
