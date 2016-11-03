@@ -16,7 +16,7 @@
 * Minimum raise point will be set by quiz type.
 * Client can choice 'die' when client isn't confident in sub-topic.
 * Maximum betting amount is set by lowest point client.
-* Server gives practice quiz for no-point client. If client solves quiz, server gives small amount point.
+* Server gives practice quiz for no-point client. If client solves quiz, server gives small amount point. But if client is wrong, losing small amount point.
 * Login and Rank system - direction of improvement
 
 ## _Key Feature_
