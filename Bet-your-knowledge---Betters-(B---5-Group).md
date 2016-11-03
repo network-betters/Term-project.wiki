@@ -9,17 +9,20 @@
 * People will get various knowledge by solving interesting quiz game. 
 * Point system will enforce interesting and exciting feeling for user.
 
+## _Contents_
+* Our application uses database for storing information about quiz and answer.
+* When user connect with server, user will take point. When user leaves the server, that point will be lost.
+* Quiz will be started when all client in the room is ready.
+* Minimum raise point will be set by quiz type.
+* Client can choice 'die' when client isn't confident in sub-topic.
+* Maximum betting amount is set by lowest point client.
+* Server gives practice quiz for no-point client. If client solves quiz, server gives small amount point.
+* Login and Rank system - direction of improvement
+
 ## _Key Feature_
 * User can bet points on quiz game, like a gamble.
 * User can choice various quiz type, such as speed quiz, flash quiz, basic quiz etc.
 * Betting system provides communication between server and client more dynamically.
-
-## _Contents_
-* Our application uses database for storing information about quiz and answer.
-* When user connect with server, user will take point. When user leaves the server, that point will be lost.
-* Betting and Point system
-* Minimum raise point will be set by quiz type.
-* Ranking System - development potential
 
 ## _Required Technology_
 * Database system
