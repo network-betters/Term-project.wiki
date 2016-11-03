@@ -20,9 +20,8 @@
 * Login and Rank system - direction of improvement
 
 ## _Key Feature_
-* User can bet points on quiz game, like a gamble.
+* User can bet points on quiz game, like a gamble. And betting system makes communication between server and client more dynamically.
 * User can choice various quiz type, such as speed quiz, flash quiz, basic quiz etc.
-* Betting system provides communication between server and client more dynamically.
 
 ## _Required Technology_
 * Database system
