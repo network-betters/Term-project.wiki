@@ -6,8 +6,8 @@
 * Kim You Min (dbals2007@naver.com)
 
 ## _Goal_
-* People will get various knowledge by solving interesting quiz game. 
-* Point system will enforce interesting and exciting feeling for user.
+* Knowledge - People will get various knowledge by solving interesting quiz game. 
+* Entertainment - Point system will enforce interesting and exciting feeling for user.
 
 ## _Contents_
 * Our application uses database for storing information about quiz and answer.
@@ -32,7 +32,7 @@
 ## _Role of each Member_
 * Kang hyung dong - Proposal presentation, implementing server side.
 * Kim You Min - Management of GitHub and Wiki page, implementing client side and swing GUI.
-* Lee Won Sang - Final presentation, Implementing database with spring framework and server side.
+* Lee Won Sang - Final presentation, Implementing database using spring framework and server side.
 
 ## _Time Line_
 ![](https://cloud.githubusercontent.com/assets/23094883/19766651/ff69ac40-9c89-11e6-8c94-ecc989cd5c9c.png)
