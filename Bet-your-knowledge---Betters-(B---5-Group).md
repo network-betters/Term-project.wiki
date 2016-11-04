@@ -10,7 +10,7 @@
 * Entertainment - Point system will enforce interesting and exciting feeling for user.
 
 ## _Contents_
-* When user connect with server, user will take point. When user leaves the server, that point will be lost.
+* When user connect with server, user will take point. When user leaves the server, that point will be losted.
 * Quiz will be started when all client in the room is ready.
 * Minimum raise point will be set by quiz type.
 * Client can choice 'die' when client isn't confident in sub-topic.
