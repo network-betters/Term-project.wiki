@@ -23,6 +23,7 @@
 ## _Key Feature_
 * User can bet points on quiz game, like a gamble. And betting system makes communication between server and client more dynamically.
 * User can choice various quiz type, such as speed quiz, flash quiz, basic quiz etc.
+* We make own rule for application.
 
 ## _Required Technology_
 * Database system
