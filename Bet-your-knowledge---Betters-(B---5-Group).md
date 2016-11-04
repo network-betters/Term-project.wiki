@@ -18,7 +18,7 @@
 * Server gives practice quiz for no-point client. If client solves quiz, server gives small amount point. But if client is wrong, losing small amount point.
 * Login and Rank system - direction of improvement
 * Our application uses database for storing information about quiz and answer.
-* Chatting system.
+* Chatting system can just chat and be used psychological warfare and submit answer.
 
 ## _Key Feature_
 * User can bet points on quiz game, like a gamble. And betting system makes communication between server and client more dynamically.
