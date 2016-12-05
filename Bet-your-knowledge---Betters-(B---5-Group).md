@@ -36,5 +36,16 @@
 * Kim You Min - Management of GitHub and Wiki page, implementing client side and swing GUI.
 * Lee Won Sang - Final presentation, Implementing database using spring framework and server side.
 
+## _Class of Code_
+* Client - Connect to server with socket. This class has information of user and show GUI.
+* DataBox - Store information of client and room
+* Login_User - Login GUI
+* MainManu - Main menu GUI
+* Quiz - Quiz game GUI
+* Room - Setting by server with topic and quiz type. This class has Data of game and user list.
+* Server - Server system of Betters. It makes room and communicates with client.
+* Problem - Store problem, answer and example.
+* ProblemDao - Access database of server, take information of quiz.
+
 ## _Time Line_
 ![](https://cloud.githubusercontent.com/assets/23094883/19766651/ff69ac40-9c89-11e6-8c94-ecc989cd5c9c.png)
