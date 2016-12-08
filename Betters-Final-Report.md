@@ -36,6 +36,11 @@
 
 ![](https://cloud.githubusercontent.com/assets/23094883/20997239/0855a4d4-bd47-11e6-819a-9fc3867eeed4.JPG)
 * Mainmenu
+
 ![](https://cloud.githubusercontent.com/assets/23094883/20997247/1880fdae-bd47-11e6-85ba-dc5a9bce672f.JPG)
 * Quiz
+
 ![](https://cloud.githubusercontent.com/assets/23094883/20997253/2c50332c-bd47-11e6-8508-c611d3b7175a.JPG)
+
+## _5. Mechanism_
+1. 
