@@ -8,6 +8,7 @@
 * PRACTICE - Practice problem
 * EXIT - Client exit the room.
 * MESSAGE - Client type message.
+
 #### From Server
 * LOGIN [userName] - Client success for login using userName.
 * SUBMIT - Client type duplicated userName.
