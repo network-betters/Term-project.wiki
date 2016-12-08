@@ -44,7 +44,12 @@
 * Quiz
 
 ![](https://cloud.githubusercontent.com/assets/23094883/20997253/2c50332c-bd47-11e6-8508-c611d3b7175a.JPG)
+* Betting
 
+![](https://cloud.githubusercontent.com/assets/23094883/21010781/5bba8014-bd91-11e6-9497-d69cebc14afb.JPG)
+* Call
+
+![](https://cloud.githubusercontent.com/assets/23094883/21010802/69944f26-bd91-11e6-91bb-13eccd15a57f.JPG)
 ## _5. Scenario_
 1. Client connect with server using socket. If nickname is unique, client can be connected. If nickname is duplicated or empty, server send "SUBMIT" protocol message and show warning pop-up.
 2. If Client connect with server successful, server send "LOGIN [userName]" protocol message.
