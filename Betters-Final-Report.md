@@ -14,10 +14,12 @@
 * ENTERED - Client success for entering the room.
 * FAILED - Client fail for entering the room.
 * MESSAGE [userName: message] - Server send message for client.
+* START - Game is started.
 * RAISE - Client finish betting.
 * DONE - Whole client finish betting.
 * CALL - Client finish extra betting.
 * WAIT - Waiting for other client betting.
+* WIN - Notice one of the client is winner.
 
 ## _3. Class of Code_
 * Client - Connect to server with socket. This class has information of user and show GUI.
@@ -42,5 +44,15 @@
 
 ![](https://cloud.githubusercontent.com/assets/23094883/20997253/2c50332c-bd47-11e6-8508-c611d3b7175a.JPG)
 
-## _5. Mechanism_
-1. 
+## _5. Scenario_
+1. Client connect with server using socket. If nickname is unique, client can be connected. If nickname is duplicated or empty, server send "SUBMIT" protocol message and show warning pop-up.
+2. If Client connect with server successful, server send "LOGIN [userName]" protocol message.
+3. Client will chose room. Then client send "ENTER [room_id]" protocol message.
+4. If client enter the room, server send "ENTERED" protocol message. If not, server send "FAILED" message. And Client's information is stored in databox.
+5. If client exit from the room, client send "EXIT" protocol message to server.
+6. Client always can chat in the room. Then client send "MESSAGE" protocol message. If server take it, server send "MESSAGE [userName : message]" protocol message to client. Finally client can get message from other client.
+7. If whole client click ready button, game will be started. Server send "STARTED" protocol message to client.
+8. Then server show subtopic and client have to bet own point in entrance order. When one of the client is betting, other clients get "WAIT" protocol message from server, and server send broadcast message to client.
+9. If all clients finish first betting, client select do or die on second betting that has extra point.
+10. Finally, all clients finish second betting, server send "DONE" protocol message to client. And showing problem to client.
+11. If one of the client guess the answer, server send "WIN" protocol message to all client. Winner client get cumulative point, and other client lose the point. Finally, all client is released from the room.
