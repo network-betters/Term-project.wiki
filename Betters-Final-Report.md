@@ -62,3 +62,8 @@
 9. If all clients finish first betting, client select do or die on second betting that has extra point.
 10. Finally, all clients finish second betting, server send "DONE" protocol message to client. And showing problem to client.
 11. If one of the client guess the answer, server send "WIN" protocol message to all client. Winner client get cumulative point, and other client lose the point. Finally, all client is released from the room.
+
+## _6. Role of Member_
+* Kang hyoung dong - Design of GUI and enter the problem in database.
+* Kim you min - Implement client and apply design on GUI.
+* Lee won sang - Implement server and construct database.
