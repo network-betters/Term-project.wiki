@@ -19,7 +19,7 @@
 * CALL - Client finish extra betting.
 * WAIT - Waiting for other client betting.
 
-## _Class of Code_
+## _3. Class of Code_
 * Client - Connect to server with socket. This class has information of user and show GUI.
 * DataBox - Store information of client and room
 * Login_User - Login GUI
@@ -30,3 +30,5 @@
 * Server - Server system of Betters. It makes room and communicates with client.
 * Problem - Store problem, answer and example.
 * ProblemDao - Access database of server, take information of quiz.
+
+## _4. GUI_
